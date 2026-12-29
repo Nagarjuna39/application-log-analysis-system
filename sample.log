@@ -1,0 +1,10 @@
+2026-12-29 10:15:20 INFO [web] Application started
+2026-12-29 10:16:02 INFO [auth] User login successful
+2026-12-29 10:20:10 ERROR [database] Database connection failed
+2026-12-29 10:21:10 ERROR [database] Database connection failed
+2026-12-29 10:22:30 WARNING [api] API response is slow
+2026-12-29 10:25:30 WARNING [api] API response is slow
+2026-12-29 10:30:15 ERROR [auth] Login authentication failed
+2026-12-29 10:31:15 CRITICAL [payment] Payment service unavailable
+2026-12-29 10:32:15 INFO [web] Health check passed
+This is a malformed line and should be counted.
